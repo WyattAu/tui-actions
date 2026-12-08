@@ -1,10 +1,10 @@
 # tui-actions
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Terminal action/keymap layer for Rust: chord parsing (ctrl+s, leader sequences), modal context stacks, conflict and unbound-key detection, help rows derived from the live keymap. No terminal dependency. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [tui-actions](https://docs.rs/tui-actions): v?, 
+- [tui-actions](https://docs.rs/tui-actions): v0.1.1, Terminal action/keymap layer for Rust: chord parsing (ctrl+s, leader sequences), modal context stacks, conflict and unbound-key detection, help rows derived from the live keymap. No terminal dependency
 
 ## Docs
 
