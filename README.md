@@ -39,3 +39,16 @@ let rows = map.help_rows();
 - **L2 domain**: pure logic, table-testable, shared by composition crates.
 
 Licensed under MIT OR Apache-2.0.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Contract and examples | `README.md` |
+| Requirements | `REQUIREMENTS.md` |
+| Crate manifest and dependency policy | `Cargo.toml` |
+| Public surface | `src/lib.rs` |
+| Action vocabulary | `src/action.rs` |
+| Chord parsing | `src/chord.rs` |
+| Keymap, modes, dispatch | `src/keymap.rs` |
+| Error taxonomy | `src/error.rs` |

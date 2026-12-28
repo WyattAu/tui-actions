@@ -1,0 +1,12 @@
+# tui-actions
+
+> The terminal input layer the estate's TUIs share (ADR-0004 §2.4): the consolidation target for kestrel-tui, suture-tui, and aileron's hand-rolled keymaps.
+
+- [Cargo.toml](Cargo.toml)
+- [README.md](README.md)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [action.rs](src/action.rs)
+- [chord.rs](src/chord.rs)
+- [error.rs](src/error.rs)
+- [keymap.rs](src/keymap.rs)
+- [lib.rs](src/lib.rs)
